@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CZR Social Bot Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; --orange: #ff7a1a; --text: #edf0f4; --muted: #b0b8c4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #101216; color: var(--text); font: 16px/1.7 Arial, sans-serif; }
+    main { max-width: 860px; margin: auto; padding: 44px 22px 70px; }
+    h1 { color: var(--orange); margin-bottom: 4px; }
+    h2 { margin-top: 30px; font-size: 21px; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: #ff9d55; overflow-wrap: anywhere; }
+    .notice { background: #1b2028; border-left: 4px solid var(--orange); padding: 12px 16px; }
+    code { color: #ffd0a8; }
+    footer { margin-top: 36px; border-top: 1px solid #333a44; padding-top: 18px; font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>CZR Social Bot Privacy Policy</h1>
+  <p><strong>Effective date:</strong> December 7, 2026</p>
+  <p class="notice">This policy explains what information CZR Social processes, why it is needed, how it is stored, and how members can request removal.</p>
+
+  <h2>1. Information We Process</h2>
+  <p>Depending on how you use CZR Social, we may process:</p>
+  <ul>
+    <li><strong>Discord information:</strong> your Discord user ID, username, server role eligibility, and points.</li>
+    <li><strong>X information:</strong> your X user ID, handle, public verification-code post, public retweets, and direct replies used for quest verification.</li>
+    <li><strong>Quest records:</strong> raid IDs, claims, point balances, verification timestamps, and engagement-scan progress.</li>
+    <li><strong>Historical records:</strong> Discord and X identifiers and point balances imported from the previous social leaderboard.</li>
+    <li><strong>Technical records:</strong> temporary cooldowns, error logs, and administrator actions needed to operate and secure the service.</li>
+  </ul>
+  <p>CZR Social does <strong>not</strong> request or store your X password, Discord password, authentication codes, login cookies, private keys, recovery phrases, or identity documents.</p>
+
+  <h2>2. How Information Is Used</h2>
+  <ul>
+    <li>Verify that you control the X account you link.</li>
+    <li>Confirm retweets and direct replies for social quests.</li>
+    <li>Award and adjust points and maintain the leaderboard.</li>
+    <li>Prevent duplicate rewards, impersonation, and account-link abuse.</li>
+    <li>Restore historical points after ownership verification.</li>
+    <li>Operate cooldowns, retries, security controls, and administrator support.</li>
+  </ul>
+
+  <h2>3. Public Information</h2>
+  <p>The leaderboard may associate your Discord identity with your X handle and point balance. This is disclosed before account linking.</p>
+  <p>The one-time ownership code must be posted publicly from your X account. It expires after 15 minutes and may be deleted from X after successful verification. Do not include passwords or other sensitive information in that post.</p>
+
+  <h2>4. Service Providers and Sharing</h2>
+  <ul>
+    <li>Public X data is checked through <strong>TwitterAPI.io</strong>, subject to its own terms and privacy practices.</li>
+    <li>Discord receives information required to provide interactions, roles, and leaderboard messages.</li>
+    <li>Verification and quest records are stored on our VPS using SQLite. Redis is used for short-lived cooldowns.</li>
+  </ul>
+  <p>We do <strong>not</strong> sell your information or share it with advertisers. Information is disclosed to service providers only as needed to operate CZR Social, or when required by law or necessary to protect the community.</p>
+
+  <h2>5. Retention</h2>
+  <p>Verified links, points, claims, and legacy records are retained while needed for the leaderboard, duplicate prevention, support, and security. Setup challenges expire after 15 minutes. Engagement scan state and unsent raid reservations are retained only as needed for reliable operation.</p>
+  <p>Administrator-requested deletion removes the member's live X link, points, claims, setup challenges, and cached engagements. Existing public posts on X and messages already sent by other parties must be handled with the relevant service. Security logs and backup copies may be retained for a limited period where needed for accountability, disaster recovery, abuse prevention, or legal obligations and should be removed or rotated when no longer necessary.</p>
+
+  <h2>6. Request Data Removal</h2>
+  <p>You can request removal by opening a private support ticket:</p>
+  <p><a href="https://discord.com/channels/1375160620311122043/1419413882425839668" rel="noopener">CZR Exchange Support — Data Removal</a></p>
+  <ol>
+    <li>Open the support link.</li>
+    <li>Click <strong>Support</strong> to create a private ticket.</li>
+    <li>Select an account/data-removal request.</li>
+    <li>Provide your Discord ID and, if relevant, your X handle so administrators can locate the correct record.</li>
+  </ol>
+  <p>Never include your password, authentication code, login cookies, private keys, or identity documents in the ticket. Administrators may need to confirm that the request belongs to you before deleting the record.</p>
+
+  <h2>7. Administrator Deletion Command</h2>
+  <p>Authorized Discord administrators can remove a member's live social data with:</p>
+  <p><code>/remove_user_data member:@member confirm:True</code></p>
+  <p>This permanently removes the member's X identity link, points, claims, pending setup requests, and cached engagements from the active database. It does not delete the member's public X posts or records controlled by third-party services. Backups should be handled separately by the infrastructure administrator.</p>
+
+  <h2>8. Security and Your Choices</h2>
+  <p>We use reasonable access controls for configuration, database files, and administrative commands. No online service can be guaranteed completely secure.</p>
+  <p>You may stop using the bot, ask for your verification link to be removed, or request correction of your handle or points. Removing a verification link may prevent future claims until you verify again. Historical raid and moderation records may be retained where necessary for security, abuse prevention, or legal reasons.</p>
+
+  <h2>9. Policy Updates</h2>
+  <p>We may update this policy when the service or legal requirements change. The effective date will be updated when a revised policy is published.</p>
+
+  <footer>For privacy questions or deletion requests, use the private CZR Exchange support ticket linked above.</footer>
+</main>
+</body>
+</html>
